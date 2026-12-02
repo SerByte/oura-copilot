@@ -1,0 +1,60 @@
+name: Bug report
+description: Something is broken or behaves unexpectedly.
+title: "[Bug]: "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for the report. **Do not paste tokens, chat IDs, database files,
+        Apple Health exports, or real biometric values.** Redact logs first.
+  - type: textarea
+    id: what-happened
+    attributes:
+      label: What happened?
+      description: Describe the actual behavior and what you expected instead.
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      placeholder: |
+        1. Run `./oura-copilot ...`
+        2. ...
+    validations:
+      required: true
+  - type: input
+    id: command
+    attributes:
+      label: Command or screen
+      description: The exact command, endpoint, or PWA screen involved.
+  - type: input
+    id: version
+    attributes:
+      label: Version
+      description: Output of `./oura-copilot --version`.
+    validations:
+      required: true
+  - type: input
+    id: environment
+    attributes:
+      label: Environment
+      description: macOS/Linux version, Python version, install method.
+    validations:
+      required: true
+  - type: textarea
+    id: logs
+    attributes:
+      label: Relevant logs
+      description: Redact secrets and personal data.
+      render: shell
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Checklist
+      options:
+        - label: I removed tokens, chat IDs, and personal health values from this report.
+          required: true
+        - label: I searched existing issues.
+          required: true

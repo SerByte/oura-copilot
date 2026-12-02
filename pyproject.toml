@@ -1,0 +1,29 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "oura-copilot"
+version = "0.9.5"
+description = "Local-first Oura Ring copilot: data lake, radar, forecast, briefing, diary, daemon, MCP"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "Oura Copilot contributors" }]
+keywords = ["oura", "oura-ring", "sleep", "hrv", "health", "quantified-self", "local-first", "sqlite", "mcp"]
+dependencies = []
+
+[project.urls]
+Homepage = "https://github.com/SerByte/oura-copilot"
+Repository = "https://github.com/SerByte/oura-copilot"
+Issues = "https://github.com/SerByte/oura-copilot/issues"
+Changelog = "https://github.com/SerByte/oura-copilot/blob/main/CHANGELOG.md"
+
+[project.scripts]
+oura-copilot = "oura_copilot.cli:main"
+
+[tool.setuptools]
+packages = ["oura_copilot"]
+
+[tool.setuptools.package-data]
+oura_copilot = ["static/*.html"]
