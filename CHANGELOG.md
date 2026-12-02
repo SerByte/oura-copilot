@@ -11,7 +11,7 @@
 - Moved the default weather location to Dublin.
 - Removed personal paths, chat IDs, and other identifying values from the
   public repository.
-- Added CI, issue templates, security policy, contribution guide, license, and
+- Added issue templates, security policy, contribution guide, license, and
   packaging checks.
 
 ## 0.9.0 — 2026-11-14
